@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gemini Image Generator"
+  short_description: "Generate Gemini ad images with strict two-step workflow"
+  default_prompt: "Use $gemini-image-generator to create images via strict two-step flow (no-text base + local Chinese overlay). Trigger quick mode with '请快速生成' or final mode with '生成最终图片'."
